@@ -1,7 +1,15 @@
-<h1>
-  <img src="./assets/programmer-avatar.png" width="45" align="center" />
+
+<h1 align="left">
+  <img src="./assets/programmer-avatar.png"
+       width="52"
+       height="52"
+       align="center"
+       alt="Programmer Avatar" />
   Hi, I'm
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=0969DA&width=350&lines=Ibran+Siddique" alt="Ibran Siddique" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=2563EB&center=false&vCenter=true&repeat=false&width=330&height=42&lines=Ibran+Siddique"
+       height="42"
+       align="center"
+       alt="Ibran Siddique" />
 </h1>
 
 **AI/ML and Agentic AI Developer | Full-Stack Developer (MERN)**
