@@ -1,15 +1,21 @@
+
 <div align="center">
-  <table border="0">
+  <table border="0" cellpadding="0" cellspacing="0">
     <tr>
-      <td valign="middle" align="center">
+      <td align="center" valign="middle">
         <img src="./assets/programmer-avatar.png"
-             width="65"
-             height="65"
+             width="55"
+             height="55"
              alt="Programmer Avatar"/>
       </td>
-      <td valign="middle" align="left">
+      <td align="center" valign="middle">
         <h1>
-          <span>Hi, I'm </span><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=32&duration=2500&pause=1000&color=2563EB&center=false&vCenter=true&width=340&height=45&lines=Ibran+Siddique" alt="Ibran Siddique"/>
+          <span>Hi, I'm</span>
+          <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=30&duration=2500&pause=1000&color=2563EB&center=false&vCenter=true&width=310&height=45&lines=Ibran+Siddique&repeat=false"
+               width="310"
+               height="45"
+               align="absmiddle"
+               alt="Ibran Siddique"/>
         </h1>
       </td>
     </tr>
