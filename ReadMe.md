@@ -1,7 +1,7 @@
 <h1>
-  <img src="./assets/programmer-avatar.png" width="45" 
-       style="vertical-align: middle; border-radius: 50%;" />
-  Hi, I'm Ibran Siddique 👋
+  <img src="./assets/programmer-avatar.png" width="45" align="center" />
+  Hi, I'm
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=0969DA&width=350&lines=Ibran+Siddique" alt="Ibran Siddique" />
 </h1>
 
 **AI/ML and Agentic AI Developer | Full-Stack Developer (MERN)**
