@@ -1,16 +1,20 @@
-
-<h1 align="left">
-  <img src="./assets/programmer-avatar.png"
-       width="52"
-       height="52"
-       align="center"
-       alt="Programmer Avatar" />
-  Hi, I'm
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=2563EB&center=false&vCenter=true&repeat=false&width=330&height=42&lines=Ibran+Siddique"
-       height="42"
-       align="center"
-       alt="Ibran Siddique" />
-</h1>
+<div align="center">
+  <table border="0">
+    <tr>
+      <td valign="middle" align="center">
+        <img src="./assets/programmer-avatar.png"
+             width="65"
+             height="65"
+             alt="Programmer Avatar"/>
+      </td>
+      <td valign="middle" align="left">
+        <h1>
+          <span>Hi, I'm </span><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=32&duration=2500&pause=1000&color=2563EB&center=false&vCenter=true&width=340&height=45&lines=Ibran+Siddique" alt="Ibran Siddique"/>
+        </h1>
+      </td>
+    </tr>
+  </table>
+</div>
 
 **AI/ML and Agentic AI Developer | Full-Stack Developer (MERN)**
 
