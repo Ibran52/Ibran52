@@ -2,20 +2,19 @@
 <div align="center">
   <table border="0" cellpadding="0" cellspacing="0">
     <tr>
-      <td align="center" valign="middle">
+      <td valign="middle" align="center">
         <img src="./assets/programmer-avatar.png"
              width="55"
              height="55"
              alt="Programmer Avatar"/>
       </td>
-      <td align="center" valign="middle">
-        <h1>
-          <span>Hi, I'm</span>
-          <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=30&duration=2500&pause=1000&color=2563EB&center=false&vCenter=true&width=310&height=45&lines=Ibran+Siddique&repeat=false"
-               width="310"
+      <td valign="middle" align="center">
+        <h1 style="margin:0; white-space:nowrap;">
+          Hi, I'm
+          <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=30&duration=1800&pause=1000&color=2563EB&center=false&vCenter=true&width=320&height=45&lines=Ibran+Siddique;AI%2FML+Developer;Agentic+AI+Developer;Full-Stack+Developer&loop=true"
                height="45"
-               align="absmiddle"
-               alt="Ibran Siddique"/>
+               align="middle"
+               alt="Typing Animation"/>
         </h1>
       </td>
     </tr>
