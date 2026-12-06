@@ -1,4 +1,8 @@
-# Hi, I'm Ibran Siddique
+<h1>
+  <img src="./assets/programmer-avatar.png" width="45" 
+       style="vertical-align: middle; border-radius: 50%;" />
+  Hi, I'm Ibran Siddique 👋
+</h1>
 
 **AI/ML and Agentic AI Developer | Full-Stack Developer (MERN)**
 
